@@ -1,0 +1,8 @@
+
+{
+  "name": "Eve Voice Call",
+  "description": "A simple and sweet voice call simulation with Eve using Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
